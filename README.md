@@ -27,9 +27,3 @@ $$\theta = 2 \arctan\left(\frac{k q_1 q}{m |b| v_0^2}\right)$$
 
 ### Scattering Angle vs. Impact Parameter
 ![Scattering Angle vs Impact Parameter](angle_vs_b.png)
-
-To plot the numerical vs. analytical scattering angle curve:
-
-```bash
-python graph.py
-```
